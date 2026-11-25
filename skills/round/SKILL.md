@@ -121,6 +121,8 @@ Agent pieces are built from instructions and tools:
 - Write the round's new or changed scenarios into `brief.md`. Scenarios change only through a plan or the user's notes.
 - Never code the steps the agent should choose.
 
+Motion is built by the `motion-design` subagent. Give it the plan's motion items, the design file, and how to open the product.
+
 Commit in small working steps.
 
 When the round grows past its plan, stop. Finish what works. Move the rest to Next or `bug.md`.
@@ -153,7 +155,8 @@ Scale the blind checks to the round:
 
 - A new or changed user flow — spawn a blind subagent to play the user. Use `dogfood` for screens, or a general-purpose subagent for a command. Give it only `brief.md`'s What it is and What good looks like, the round's Goal and Try, and how to open the product.
 - An agent ability ran — spawn a blind judge. Give it only the ability's Goal, each scenario's good result, and the agent's real output. It grades each scenario pass or fail, with one reason.
-- Risk is not none — spawn one blind reviewer. Give it the branch diff and `brief.md`'s Hard rules. It checks every Hard rule still holds.
+- Code with logic changed, or Risk is not none — spawn `code-reviewer`. Give it the branch diff, the round's Goal, and `brief.md`'s Hard rules. It checks every Hard rule still holds.
+- Motion changed — spawn `impeccable:impeccable-motion-reviewer`. Give it the packet `motion-design` returned.
 
 Fix every failure inside the round's goal. Sort every other bug per Rules. Move other findings to Next.
 
