@@ -94,7 +94,7 @@ A screen with a design file is built to its whole look. Moving any part to a lat
 
 Enter plan mode. Write a short plan.
 
-Exit plan mode. This is the round's approval.
+Exit plan mode in a later message than the plan's last write. A call in the same message shows the old plan. This is the round's approval.
 
 Fill the round's Try and Risk lines. Set status `building`. Commit.
 
