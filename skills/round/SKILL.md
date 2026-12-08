@@ -5,7 +5,7 @@ description: Runs the next round of an autoloop project. Picks one piece, builds
 
 # Round
 
-Runs one round. Reads and rewrites `brief.md`, `log.md`, and `bug.md`. Writes the round's code and tests.
+Runs one round, or a batch of rounds side by side. Reads and rewrites `brief.md`, `log.md`, and `bug.md`. Writes the round's code and tests.
 
 Read `../../loop.md` first. Resolve `../../` paths against `${CLAUDE_PLUGIN_ROOT}`.
 
@@ -33,9 +33,17 @@ Every round aims for zero new Loose bugs. Sort each bug found mid-round into the
 
 Small means one fix and one test. It adds no screen, and no choice for the user.
 
+A batch is 2 to 5 rounds run side by side. Each keeps its own branch, entry, and choice.
+
+Rounds share a batch only when their plans share no file. The docs don't count. None may need another's result.
+
+In a batch, only the main session edits the docs. Each status edit goes on that round's own branch.
+
 ## Resume
 
-Look for an unmerged `round-*` branch. None means a new round, at Step 1.
+Look for unmerged `round-*` branches. None means a new round, at Step 1. Several means a batch: resume each one as below.
+
+A round branch still has a worktree? Commit its work there, then remove the worktree.
 
 Base's `log.md` already lists that branch as `dropped`? Finish the drop: delete the branch.
 
@@ -74,6 +82,8 @@ A bug round fixes bugs by impact times visibility, highest first. Impact is how 
 
 Recommend by what the round needs. Pick what most reduces doubt, or what the user wants to see.
 
+Some top Next items could share a batch? Recommend it. Name the files each round will change.
+
 Once the round is picked, record it at once, so the docs show it:
 
 - Create the branch, per `../../loop.md`'s Git section.
@@ -81,6 +91,8 @@ Once the round is picked, record it at once, so the docs show it:
 - Remove its feature from Next, and renumber Next.
 - Move its bugs from `bug.md` to its Bugs line.
 - Commit.
+
+A batch makes these edits for every round in one base-branch commit. Then it creates each round's branch from that commit.
 
 The user drops or swaps the pick before approving the plan? Drop the round, per Step 4's Drop.
 
@@ -94,6 +106,8 @@ A screen with a design file is built to its whole look. Moving any part to a lat
 
 Enter plan mode. Write a short plan.
 
+A batch writes one plan, with a section per round. Each section lists the files it changes. Two sections share a file? Tell the user, and drop one round per Step 4's Drop.
+
 Exit plan mode in a later message than the plan's last write. A call in the same message shows the old plan. This is the round's approval.
 
 Fill the round's Try and Risk lines. Set status `building`. Commit.
@@ -101,6 +115,14 @@ Fill the round's Try and Risk lines. Set status `building`. Commit.
 Gate: the user picked the round and approved the plan. The round is in `log.md`, with status `building`. Its items are gone from Next and `bug.md`.
 
 ## Step 2 — Build
+
+A batch builds its rounds at once. Spawn one `coder` subagent per round, all in one message:
+
+- Make a worktree of the round's branch for it.
+- Give it the round's plan section, this step's rules, and `brief.md`'s Hard rules.
+- It commits on that branch, and never edits the docs.
+- Motion items go to `motion-design` after its coder returns.
+- When all return, check each round's gate, then remove the worktrees.
 
 Code with logic is built test-first:
 
@@ -132,6 +154,8 @@ Gate: every piece with logic has a test, and all pass. Every agent piece is inst
 ## Step 3 — Check
 
 Set status `checking`.
+
+A batch checks one round at a time, on its own branch. Two running copies of the product could clash. Spawn every round's `code-reviewer` at once, first.
 
 Run the full test suite, fresh. Read the exit code.
 
@@ -177,12 +201,16 @@ Show the user the Try. Use screenshots for every screen, the command and its out
 Tell the user how to try it themselves. Ask one question: keep, adjust, or drop?
 
 - Adjust — set status `building`, and return to Step 2 with their notes. Write the notes on the round's own `Adjust:` line, never into Try; Try stays the user's steps.
-- Drop — switch to the base branch. Add the round to its `log.md` as `dropped`, with the reason and Learned. Its feature goes back to Next, and its bugs to `bug.md`, unless the user drops them too. So does each feature the user asked for during the round. So do items the cockpit's rail added during the round: its commits start with `rail:`. Commit, then delete the round branch per `../../loop.md`'s Git section.
+- Drop — switch to the base branch. Mark the round `dropped` in its `log.md`, with the reason and Learned. Add the round there first if it is missing. Its feature goes back to Next, and its bugs to `bug.md`, unless the user drops them too. So does each feature the user asked for during the round. So do items the cockpit's rail added during the round: its commits start with `rail:`. Commit, then delete the round branch per `../../loop.md`'s Git section.
 - Keep — move to Step 5.
+
+A batch shows all its rounds in one message. The user answers for each round. An adjusted round returns to Step 2 alone. The others go on.
 
 Gate: the user chose keep or drop.
 
 ## Step 5 — Record
+
+A batch records its kept rounds one at a time. Merge the base branch into each round branch first, and rerun its tests. Push and deploy once, after the last merge.
 
 Write the round's Result and Learned.
 

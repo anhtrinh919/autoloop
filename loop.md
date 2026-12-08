@@ -123,11 +123,12 @@ End with one line: reply `ok` to accept every recommendation, or answer by numbe
 Set the model on every spawn:
 
 - Research and blind checks: Sonnet.
+- Building from an approved plan: Sonnet.
 - A blind check on a round whose Risk is not none: Opus.
 
 A blind subagent has no conversation history. It sees only what its check needs.
 
-A named agent may be missing, such as `crawler` or `dogfood`. Use a general-purpose subagent with the same brief.
+A named agent may be missing, such as `coder`, `crawler`, or `dogfood`. Use a general-purpose subagent with the same brief.
 
 ## Git
 
