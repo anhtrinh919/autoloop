@@ -67,12 +67,32 @@ Three docs, all living. They always state the product as it is today.
 
 Follow `../../templates/brief.md`, `../../templates/log.md`, and `../../templates/bug.md`. Git history holds the rest.
 
-Each Next item is a feature, and its own round. Split a big one when it is picked.
+Each Next item is a round: one part of the product, named in a few words.
+A part is a system, a capability, a screen, or a process. It works end to end.
+Next names the parts in build order. The detail goes in each round's plan.
+
+Size a round as one decently large feature. Use your judgement.
+
+- Good rounds: "build sign-up and login", "build notifications", "build the app shell with mock features", "agent basic toolkit".
+- Bad rounds: "user spends 1 day in the app" — too vague. "Teach the agent to recognise money" — a one-line fix.
+- Bad Next: rounds of wildly different sizes and importance from each other.
+
+Order Next in layers:
+
+1. Foundation — the thinnest whole product, in its real surface. Stubs fill the rest.
+2. Core — the parts that beat what users have today. The brief's north star leads.
+3. In the user's hands — the parts that bring the core to the user.
+4. Niceties — last.
+
+Important rounds first, small features after.
+Within a layer, first what later parts stand on, then the most core or riskiest.
+Setup work goes in the first round that needs it.
+Interviews and research happen inside the round that needs them.
 
 Write each Next item as two sentences:
 
-- First — what it is, in 4 to 6 words.
-- Second — a description or note. It can run longer.
+- First — the part it builds, in 4 to 6 words.
+- Second — what it adds, in plain words. It can run longer.
 
 Next is the build order. Its top item is the next round.
 

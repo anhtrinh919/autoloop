@@ -1,6 +1,6 @@
 # <Product name> — log
 
-15 words a sentence. Living doc. Next holds open features, in build order, numbered by the round each would be. Bugs live in `bug.md`. Rounds holds every round, newest first.
+15 words a sentence. Living doc. Next holds the product's parts still to build, in build order, numbered by the round each would be. Bugs live in `bug.md`. Rounds holds every round, newest first.
 
 ## Next
 
