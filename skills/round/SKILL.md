@@ -53,7 +53,7 @@ Otherwise check it out, and find the round whose Branch names it:
 - `picking` — Step 1, after the pick. Restate the round, then ask and plan.
 - `building` — Step 2. Diff the branch to see what is done.
 - `checking` — Step 3.
-- `showing` — Step 4.
+- `showing` — Step 4. Keep, adjust, or drop was already asked. Never ask it again.
 - `kept` — Step 5's merge, push, and deploy.
 
 ## Step 1 — Pick
@@ -198,7 +198,15 @@ Set status `showing`, in the same commit.
 
 Show the user the Try. Use screenshots for every screen, the command and its output, or each scenario's grade and real output. List every bug this round fixed off-plan, and every item it added to Next or `bug.md`.
 
-Tell the user how to try it themselves. Ask one question: keep, adjust, or drop?
+Tell the user how to try it themselves, with a link to click:
+
+- The live link, a localhost link, or a Tailscale link for the phone.
+- Open the link yourself first.
+- No link fits, such as a terminal app? Give the command to paste.
+
+Ask one question: keep, adjust, or drop? Ask it once a round, even after an adjust.
+
+A reply with no choice means more to do, or not ready. Changes it asks for are an adjust. Otherwise answer it, and wait.
 
 - Adjust — set status `building`, and return to Step 2 with their notes. Write the notes on the round's own `Adjust:` line, never into Try; Try stays the user's steps.
 - Drop — switch to the base branch. Mark the round `dropped` in its `log.md`, with the reason and Learned. Add the round there first if it is missing. Its feature goes back to Next, and its bugs to `bug.md`, unless the user drops them too. So does each feature the user asked for during the round. So do items the cockpit's rail added during the round: its commits start with `rail:`. Commit, then delete the round branch per `../../loop.md`'s Git section.

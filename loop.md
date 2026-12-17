@@ -61,7 +61,7 @@ A live agent run uses the real model. A mocked or scripted model never counts. A
 
 Three docs, all living. They always state the product as it is today.
 
-- `brief.md` — what the product is, its hard rules, its agent abilities, and settled choices.
+- `brief.md` — what the product is, its use cases, its hard rules, its agent abilities, and settled choices.
 - `log.md` — the Next list of features in build order, and every round, newest first.
 - `bug.md` — open bugs and small changes.
 
@@ -70,6 +70,7 @@ Follow `../../templates/brief.md`, `../../templates/log.md`, and `../../template
 Each Next item is a round: one part of the product, named in a few words.
 A part is a system, a capability, a screen, or a process. It works end to end.
 Next names the parts in build order. The detail goes in each round's plan.
+Next builds toward `brief.md`'s use cases. Done, it is a full product that does each one.
 
 Size a round as one decently large feature. Use your judgement.
 
@@ -80,7 +81,7 @@ Size a round as one decently large feature. Use your judgement.
 Order Next in layers:
 
 1. Foundation — the thinnest whole product, in its real surface. Stubs fill the rest.
-2. Core — the parts that beat what users have today. The brief's north star leads.
+2. Core — the parts that beat what users have today. The brief's use cases lead.
 3. In the user's hands — the parts that bring the core to the user.
 4. Niceties — last.
 
@@ -145,6 +146,12 @@ Set the model on every spawn:
 - Research and blind checks: Sonnet.
 - Building from an approved plan: Sonnet.
 - A blind check on a round whose Risk is not none: Opus.
+
+Research for a stack, tool, or service starts on Product Hunt:
+
+- Search it yourself, for popular products and for recent launches.
+- Give the crawler those finds to check.
+- Rank them above other results.
 
 A blind subagent has no conversation history. It sees only what its check needs.
 

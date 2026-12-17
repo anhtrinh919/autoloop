@@ -10,6 +10,12 @@
 
 - <A sentence the user would say when the product works.>
 
+## Use cases
+
+The killer use cases the user picked.
+
+- <one job, start to end, in the user's words> — <why it beats today's options>
+
 ## Hard rules
 
 Things that must be exact, or must never happen. Each one is code, with a test.
