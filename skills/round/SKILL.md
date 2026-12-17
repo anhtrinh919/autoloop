@@ -198,11 +198,11 @@ Set status `showing`, in the same commit.
 
 Show the user the Try. Use screenshots for every screen, the command and its output, or each scenario's grade and real output. List every bug this round fixed off-plan, and every item it added to Next or `bug.md`.
 
-Tell the user how to try it themselves, with a link to click:
+Start the product yourself, and keep it running. Give the user a link to click:
 
 - The live link, a localhost link, or a Tailscale link for the phone.
 - Open the link yourself first.
-- No link fits, such as a terminal app? Give the command to paste.
+- A terminal app has no link. Run it yourself, and show its screen.
 
 Ask one question: keep, adjust, or drop? Ask it once a round, even after an adjust.
 

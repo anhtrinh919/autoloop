@@ -27,9 +27,14 @@ Spawn one `crawler` subagent, with no conversation history. Give it the idea, th
 
 - Which 3 to 5 real products do people use for this today? What gap does each leave?
 - Which packages, services, or platform features already solve parts of it?
-- Which 3 to 5 killer use cases could it own? Each is one job it does far better.
+- Which jobs do users complain about, in their own words? Quote real posts, with dates.
 
 Ask the first questions of Step 2 while it runs.
+
+From the report, draft 3 to 5 killer use cases. Each is a short demo: who does what, and what happens.
+
+- Give each the findings it rests on, and its closest rival.
+- End with your pick, and why.
 
 Gate: the user sees the gap, what it can reuse, and the killer use cases.
 
@@ -38,7 +43,7 @@ Gate: the user sees the gap, what it can reuse, and the killer use cases.
 Ask in rounds, following `../../loop.md`'s Asking format. Cover:
 
 - what the product is, and who uses it
-- which killer use cases to build toward: the user picks from Step 1's, with your pick
+- the goals: the user picks Step 1's killer use cases, in order, as first goal, second goal
 - what good looks like, in the user's words
 - hard rules: what must be exact, and what must never happen
 - what it will not do
@@ -61,7 +66,7 @@ Ask one question: does this match what you mean? Revise until the user says yes.
 Only then write the files:
 
 - `brief.md`, as approved.
-- `log.md` from `../../templates/log.md`. Fill Next with the rounds to the picked use cases, in your recommended order, numbered.
+- `log.md` from `../../templates/log.md`. Fill Next with the rounds to the goals, in your recommended order, numbered.
 - `bug.md` from `../../templates/bug.md`, with no items.
 - This line in the project's `CLAUDE.md`, creating the file when missing:
 
