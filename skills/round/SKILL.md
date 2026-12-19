@@ -104,6 +104,8 @@ The plan holds no questions. It states each answer as a settled choice. A questi
 
 A screen with a design file is built to its whole look. Moving any part to a later round needs the user's yes.
 
+Every UI design includes its motion, unless the user says it needs none.
+
 Enter plan mode. Write a short plan.
 
 A batch writes one plan, with a section per round. Each section lists the files it changes. Two sections share a file? Tell the user, and drop one round per Step 4's Drop.

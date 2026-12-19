@@ -156,6 +156,8 @@ Research for a stack, tool, or service starts on Product Hunt:
 
 A blind subagent has no conversation history. It sees only what its check needs.
 
+Brief a design subagent with only the goal and the bar it must clear. Never tell it how to work: no steps, styles, or pieces to reuse.
+
 A named agent may be missing, such as `coder`, `crawler`, or `dogfood`. Use a general-purpose subagent with the same brief.
 
 ## Git
