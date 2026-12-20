@@ -98,7 +98,7 @@ The user drops or swaps the pick before approving the plan? Drop the round, per 
 
 Then restate the round in chat. Name its idea, its goals, and what it builds. Name the blocks and connections it adds or changes, per `brief.md`'s Building blocks.
 
-Ask every open question in chat first, per `../../loop.md`'s Asking section. Wait for the answers.
+Show the round's design and ask every main choice in chat first, per `../../loop.md`'s Asking section. Wait for the answers.
 
 The plan holds no questions. It states each answer as a settled choice. A question found while planning goes to chat, before the plan is shown.
 

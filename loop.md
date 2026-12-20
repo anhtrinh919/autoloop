@@ -129,7 +129,14 @@ Do not invent product limitations. Write a limit only when the user stated it or
 
 ## Asking
 
-Ask only decisions the user would notice. Decide plumbing yourself.
+Before building a product, feature or architecture, show it clearly. Get the user's full understanding and agreement first.
+
+- Show how it works: its parts, how they connect, and an example with the user's own data. Add a diagram or mockup when words are not enough.
+- Ask every main choice in it, with the options and why you pick one. A main choice is one the user would notice.
+- Never decide main parts silently and ask only the remaining ones. The user reads the questions at the end of a turn, and misses choices made above them.
+- Never ask a rubber-stamp question.
+
+Decide plumbing yourself, and list what you decided right above the questions.
 Read requests for intent and common sense, not letter; when the user is unsure, propose options with your pick and why.
 
 Number each question, with your recommended answer:
@@ -138,7 +145,7 @@ Number each question, with your recommended answer:
 >
 > ➡️ <recommended answer>
 
-End with one line: reply `ok` to accept every recommendation, or answer by number.
+End with one line: answer each question by number.
 
 ## Subagents
 
