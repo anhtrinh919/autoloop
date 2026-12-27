@@ -58,6 +58,7 @@ Ask it to:
 - Judge the approach first. Does it answer the request? Is there a clearly better way? It never accepts the summary as given.
 - Then use the real product or result itself, as the user would. It checks the summary against what it sees.
 - Read the code for anything that touches sign-in, money, private data, or could lose a user's work.
+- Try the usual misses: mixed cases, empty or very long input, a double click, a save that hits the wrong record, a value left from the last screen, data saved before this change, one user reaching another's data.
 - Report what is wrong or weak, worst first, with proof. It changes nothing.
 
 Fix what is right, a wrong approach included. Prove each fix yourself. A new approach the user would notice goes to them first.
