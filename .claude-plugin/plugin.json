@@ -1,7 +1,7 @@
 {
   "name": "autoloop",
-  "version": "0.1.32",
-  "description": "A light build loop for new projects. Start turns an idea into a brief. Round runs one round at a time: pick one piece, build it, run it for real, show it, keep or drop it. Made for small projects and products with their own AI agent. Invoke a skill as /autoloop:<name>.",
+  "version": "0.1.33",
+  "description": "A light build loop for products that live across many chats. It keeps a brief and a log, reviews every round from outside, and ships. Runs only when you type /autoloop.",
   "author": {
     "name": "Anh Trinh",
     "url": "https://github.com/anhtrinh919"

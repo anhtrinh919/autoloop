@@ -1,14 +1,11 @@
 # autoloop
 
-A light build loop. `loop.md` holds what every skill shares. Read it in full before editing any skill.
+A light build loop in one skill: `skills/autoloop/SKILL.md`. Read it in full before editing it.
 
-Writing style for every file under `skills/` and `templates/`, and for `loop.md`:
-
-- 15 words a sentence. Plain, common words.
-- State a rule once, in the one file that owns it. A rule every skill shares lives in `loop.md`.
-- A skill keeps this order: frontmatter, title and one line on what it reads and writes, Rules, Resume, Steps, Hand-off.
-- A step gets a gate only when its output can be wrong in a way that matters.
-- Keep every rule that must bend per project flexible. Never fix a build order or a surface.
+- 15 words a sentence. Plain, common words. State a rule once.
+- Say what must be true at the end. Leave the how to Claude.
+- Only the user starts it. Keep `disable-model-invocation: true`.
+- Add a rule only when the user asks, or a real round failed without it. Keep the skill under 800 words.
 
 `.githooks/pre-commit` bumps the plugin version on commits that touch other files. Leave the version alone.
 
