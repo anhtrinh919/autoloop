@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "autoloop",
-  "description": "A light build loop, one skill.",
+  "description": "A light build loop, two skills.",
   "owner": {
     "name": "Anh Trinh",
     "url": "https://github.com/anhtrinh919"
@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "autoloop",
-      "description": "A light build loop for products that live across many chats. It keeps a brief and a log, reviews every round from outside, and ships. Runs only when you type /autoloop.",
+      "description": "A light build loop for products that live across many chats. Explore settles a new product's key components and builds it roughly. Feature grows a clear one, round by round. Runs only when you type /autoloop:explore or /autoloop:feature.",
       "source": "./",
       "category": "workflow"
     }
