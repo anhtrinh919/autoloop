@@ -1,6 +1,6 @@
 {
   "name": "autoloop",
-  "version": "0.1.35",
+  "version": "0.1.36",
   "description": "A light build loop for products that live across many chats. Explore settles a new product's key components and builds it roughly. Feature grows a clear one, round by round. Runs only when you type /autoloop:explore or /autoloop:feature.",
   "author": {
     "name": "Anh Trinh",

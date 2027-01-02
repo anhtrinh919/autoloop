@@ -38,7 +38,7 @@ Show the user each component, why it is key, and its research scope. Their OK co
 Take one at a time, starting with the one the others depend on most. Each is its own research and brainstorming project, never a few lines.
 
 1. **Research.** Run `/research` on how the best products do it.
-2. **Discuss.** Bring the real options for its architecture, structure and logic. Show how each would work in this product, with your pick and why. Where people see and steer the product, `paper-design` draws the main options.
+2. **Discuss.** Bring the real options for its architecture, structure and logic. Show how each would work in this product, with your pick and why. Where people see and steer the product, `paper-design` draws the main options. Brief it by Design in `${CLAUDE_PLUGIN_ROOT}/shared/round.md`.
 3. **Plan our own.** Shape the component for this product with the user. This is a plan, not code.
 4. **Confirm.** The user confirms it. Record it in `decisions.md`, then start the next one.
 

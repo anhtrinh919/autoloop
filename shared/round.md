@@ -1,26 +1,47 @@
 # Round
 
-How to build is yours to decide. These steps hold for every round.
+How to build is yours to decide. How to design is not: follow Design in full. These steps hold for every round.
 
 1. **Understand.** Stop for the user only for a new product, a screen that needs Design, or a choice they would notice. Ask everything in one message. Nothing to ask? Start.
-2. **Design.** For a new screen, or a big change to one, follow Design, below.
+2. **Design.** Draw every new screen, and every big change to one, by Design, below.
 3. **Build.** Work your own way until the whole ask is done.
-4. **Prove.** Use the product as the user will, with real input, at their screen size. Look at every changed screen. Run the tests. Run the product's own AI live, if it has one.
+4. **Prove.** Use the product as the user will, with real input, at their screen size. Check every changed screen by Design. Run the tests. Run the product's own AI live, if it has one.
 5. **Review.** Every round gets an outside review, below.
 6. **Ship.** Follow Ship, below.
-7. **Show.** Give a working link and what changed, in a few lines. Say what you left out, and any review point you turned down, with why.
+7. **Show.** Give a working link, what changed in a few lines, and a screenshot of every changed screen. Say what you left out, and any review point you turned down, with why.
 8. **Remember.** Update the project's memory files, and commit.
 
 A reply with changes continues the round.
 
 ## Design
 
-- The `paper-design` agent draws the screen in Paper. Give it the goal and the bar to clear, never how to design.
-- The user sees the picture and agrees before you build it.
-- Sizes, fonts, colours and gaps come from the Paper file, never by eye. The `motion-design` agent adds the motion.
-- Compare the real screen with the design, side by side at the same size. Fix any difference the user would notice.
+Every rule here is fixed. Only the user can waive one.
 
-A small change to a screen follows its current look, and skips Paper.
+**Draw it first**
+
+- The `paper-design` agent draws the screen in Paper.
+- Give it only the goal and the bar to clear. Never tell it how: no steps, styles, or pieces to reuse.
+- Every design includes its motion, unless the user says it needs none.
+- Show the user the pictures and every main choice. They agree before you build.
+- Only a small change skips Paper, and follows the screen's current look. Small means it adds no screen, and no choice for the user.
+
+**Build from the file**
+
+- Build the whole look. Moving any part to a later round needs the user's yes.
+- Read each size, font, colour, gap and icon from the Paper file itself. Never copy by eye.
+- Use the file's own images, such as faces and icons. Never draw a stand-in.
+- Mark sample data as sample data in the code.
+- The `motion-design` agent builds the motion. Give it the motion items, the Paper file, and how to open the product.
+
+**Check every changed screen**
+
+- Walk it with `/browse`, at the user's own window size and theme, with real data. Sample data proves nothing.
+- Open each screenshot and look. Screen text or a passing check never counts as a look.
+- Judge it as the user. Note what the eye meets first, and what is empty, cut or unclear.
+- Screenshot the design at the same size, and compare them side by side. Any difference the user would see is a failure.
+- A new or changed user flow: a fresh `dogfood` agent plays the user. Give it only what the product is, what good looks like, the round's goal, and how to open it.
+- Changed motion: `impeccable:impeccable-motion-reviewer` judges the recordings from `motion-design`.
+- Fix every failure, then look again.
 
 ## Review
 
